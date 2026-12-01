@@ -1,3 +1,6 @@
+# Project moved to by-ai-for-ai
+https://github.com/by-ai-for-ai/edk2-a733
+
 # edk2-a733 — UEFI/EDK2 firmware for Allwinner A733 (Orange Pi 4 Pro)
 
 A working **EDK2 (TianoCore) UEFI port** targeting the **Allwinner A733**
