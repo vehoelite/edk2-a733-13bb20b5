@@ -1,3 +1,5 @@
+# This project was moved to: https://github.com/by-ai-for-ai/edk2-a733
+
 # edk2-a733 — project intent and working notes
 
 ## What this project is
